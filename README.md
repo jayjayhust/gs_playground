@@ -50,6 +50,12 @@ Large-scale training pipelines, full benchmark suites, generated 3DGS asset coll
 
 - Linux x86_64. The preview package is intended for 64-bit Linux systems.
 - NVIDIA GPU with a recent Linux driver. The dependencies use the CUDA 12.8 PyTorch wheel; a local CUDA toolkit installation is not required, but the NVIDIA driver must be new enough for the bundled CUDA runtime. You can check driver visibility with `nvidia-smi`.
+```bash
+# My computer is RTX 5070ti with nvidia-smi version 595.58.03 pre-installed
+# Download cuda toolkit 12.8.0 installer for linux ubuntu 22.04 x86_64, but install without driver installation
+wget https://developer.download.nvidia.com/compute/cuda/12.8.0/local_installers/cuda_12.8.0_570.86.10_linux.run
+sudo sh cuda_12.8.0_570.86.10_linux.run
+```
 - `git` for cloning the repository.
 - `uv` for dependency resolution, Python environment creation, and running the demos. No manual virtual env setup is required.
 
